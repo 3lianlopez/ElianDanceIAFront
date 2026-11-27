@@ -30,6 +30,18 @@ Thumbnails use a neon title treatment with surreal orbital and particle details.
 The montage renderer prioritizes speed; faster encoding may produce a somewhat
 larger output file.
 
+The dance editor groups nine per-video editing tags into opening, transitions,
+camera, music, and look categories. They include motion tracking (enabled by
+default), beat-synced glitch and zoom, opening flashes/fades, and color/grain
+looks. Bass analysis runs only when its tag is selected. These tags do not
+change the ARC RAIDERS highlight workflow.
+
+The dance editor's **Renderizar video final** action asks for an output name
+and saves the `.mp4` under `storage/processed_videos/`. After a successful
+render, **TikTok Studio** opens the upload page so the user can select the
+exported file and publish it manually. The app does not directly publish or
+create TikTok drafts; that requires an approved TikTok API integration.
+
 The ARC RAIDERS selection card uses an original abstract illustration rather
 than official game key art.
 
@@ -64,6 +76,25 @@ Then run the desktop client from this directory:
 ```powershell
 flutter run -d windows
 ```
+
+## Abrir la app desde un iPhone en la red local
+
+Conecta el PC y el iPhone a la misma red Wi-Fi. Desde PowerShell, en la carpeta
+principal del proyecto, ejecuta:
+
+```powershell
+.\run_local.ps1
+```
+
+El script compila la interfaz web y arranca el motor en el PC. La ventana
+mostrará la dirección local que debes abrir en Safari y un código de acceso
+temporal que debes introducir en la app. Si Windows Firewall pregunta, permite
+el acceso solo en redes privadas. Mantén la ventana abierta y el PC encendido
+mientras editas; el código cambia al reiniciar el servidor. No configures
+redirección de puertos del router ni compartas el código fuera de tu Wi-Fi.
+La conexión local usa HTTP; úsala solo en una red privada de confianza, no en
+una Wi-Fi pública. Por seguridad, si recargas Safari tendrás que volver a
+introducir el código.
 
 Run Flutter checks from this directory:
 
